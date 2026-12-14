@@ -1,0 +1,8 @@
+{
+  "name": "Remix Go AI Hub - Practical AI Training Platform (unslopped)",
+  "description": "Enterprise AI training, prompt engineering library, and peer use case platform. Features Ask AI 3-tier cascade search, peer Wins wall, tools directory, and learning tracks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,325 @@
+@import "tailwindcss";
+
+/* ========================================================================= */
+/* DESIGN TOKENS: Warm Light & Graphite Dark Ramps + Default/Green Accents   */
+/* ========================================================================= */
+:root {
+  --ease-out-expo: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Light Warm Ramp (Default) */
+  --bg-deep: #EFE9DF;
+  --bg-page: #F7F4EE;
+  --bg-card: #FDFBF7;
+  --bg-raised: #EFE9DF;
+  --border-hairline: rgba(31, 27, 22, 0.08);
+  --border-strong: rgba(31, 27, 22, 0.16);
+  --text-primary: #1F1B16;
+  --text-secondary: #5E554A;
+  --text-muted: #6B6257;
+
+  /* Default Cobalt Accent */
+  --accent: #1D4ED8;
+  --accent-hover: #1E40AF;
+  --accent-ink: #1E3A8A;
+  --accent-fg: #FFFFFF;
+  --accent-subtle: rgba(29, 78, 216, 0.08);
+  --accent-subtle-border: rgba(29, 78, 216, 0.22);
+
+  /* Semantic Toned */
+  --positive: #15803D;
+  --positive-bg: rgba(22, 163, 74, 0.10);
+  --positive-border: rgba(22, 163, 74, 0.24);
+  --negative: #B91C1C;
+  --negative-bg: rgba(220, 38, 38, 0.08);
+  --negative-border: rgba(220, 38, 38, 0.22);
+  --warning: #92400E;
+  --warning-bg: rgba(217, 119, 6, 0.10);
+  --warning-border: rgba(217, 119, 6, 0.25);
+
+  --shadow-sm: 0 1px 2px rgba(31, 27, 22, 0.05);
+  --shadow-float: 0 8px 24px rgba(31, 27, 22, 0.07);
+}
+
+/* Light + Green Theme Accent (Warm neutral surfaces + Forest Pine accent) */
+[data-theme="green"],
+.theme-green {
+  --accent: #044B39;
+  --accent-hover: #033B2D;
+  --accent-ink: #044B39;
+  --accent-fg: #FFFFFF;
+  --accent-subtle: rgba(4, 75, 57, 0.08);
+  --accent-subtle-border: rgba(4, 75, 57, 0.24);
+}
+
+/* Dark Graphite Ramp */
+html.dark,
+[data-color-mode="dark"] {
+  color-scheme: dark;
+
+  --bg-deep: #0F0F10;
+  --bg-page: #141415;
+  --bg-card: #19191B;
+  --bg-raised: #232325;
+  --border-hairline: rgba(237, 237, 237, 0.08);
+  --border-strong: rgba(237, 237, 237, 0.16);
+  --text-primary: #EDEDED;
+  --text-secondary: #A1A1A6;
+  --text-muted: #85858B;
+
+  /* Default Cobalt Dark Accent */
+  --accent: #2563EB;
+  --accent-hover: #3B82F6;
+  --accent-ink: #93C5FD;
+  --accent-fg: #FFFFFF;
+  --accent-subtle: rgba(37, 99, 235, 0.16);
+  --accent-subtle-border: rgba(96, 165, 250, 0.28);
+
+  /* Semantic Toned Dark */
+  --positive: #4CC38A;
+  --positive-bg: rgba(76, 195, 138, 0.12);
+  --positive-border: rgba(76, 195, 138, 0.28);
+  --negative: #F87171;
+  --negative-bg: rgba(229, 72, 77, 0.14);
+  --negative-border: rgba(229, 72, 77, 0.30);
+  --warning: #FBBF24;
+  --warning-bg: rgba(245, 158, 11, 0.14);
+  --warning-border: rgba(245, 158, 11, 0.30);
+
+  --shadow-sm: none;
+  --shadow-float: 0 12px 32px rgba(0, 0, 0, 0.45);
+}
+
+/* Dark + Green Theme Accent (Graphite neutral surfaces + Pine/Mint accent) */
+html.dark[data-theme="green"],
+html.dark.theme-green,
+[data-color-mode="dark"][data-theme="green"] {
+  --accent: #0D634C;
+  --accent-hover: #107558;
+  --accent-ink: #CBF39D;
+  --accent-fg: #FFFFFF;
+  --accent-subtle: rgba(30, 169, 123, 0.14);
+  --accent-subtle-border: rgba(114, 198, 19, 0.30);
+}
+
+@layer base {
+  html {
+    font-family: 'Instrument Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background-color: var(--bg-page);
+    color: var(--text-primary);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    font-family: 'Instrument Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background-color: var(--bg-page);
+    color: var(--text-primary);
+    transition: background-color 180ms var(--ease-out-expo), color 180ms var(--ease-out-expo);
+  }
+
+  /* Focus ring for keyboard navigation */
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+
+  input::placeholder,
+  textarea::placeholder {
+    color: var(--text-muted);
+    opacity: 1;
+  }
+}
+
+/* ========================================================================= */
+/* SEMANTIC SURFACE, TEXT, BORDER & BUTTON UTILITIES                         */
+/* ========================================================================= */
+
+.surface-deep {
+  background-color: var(--bg-deep);
+}
+
+.surface-page {
+  background-color: var(--bg-page);
+}
+
+.surface-card {
+  background-color: var(--bg-card);
+  border-color: var(--border-hairline);
+}
+
+.surface-raised {
+  background-color: var(--bg-raised);
+  border-color: var(--border-hairline);
+}
+
+.border-hairline {
+  border-color: var(--border-hairline);
+}
+
+.border-hairline-strong {
+  border-color: var(--border-strong);
+}
+
+.text-primary {
+  color: var(--text-primary);
+}
+
+.text-secondary {
+  color: var(--text-secondary);
+}
+
+.text-muted {
+  color: var(--text-muted);
+}
+
+.text-accent {
+  color: var(--accent-ink);
+}
+
+.bg-accent {
+  background-color: var(--accent);
+  color: var(--accent-fg);
+}
+
+.bg-accent-subtle {
+  background-color: var(--accent-subtle);
+  border-color: var(--accent-subtle-border);
+  color: var(--accent-ink);
+}
+
+.btn-primary {
+  background-color: var(--accent);
+  color: var(--accent-fg);
+  border: 1px solid transparent;
+  transition: background-color 150ms var(--ease-out-expo), transform 150ms var(--ease-out-expo), opacity 150ms var(--ease-out-expo);
+}
+.btn-primary:hover:not(:disabled) {
+  background-color: var(--accent-hover);
+}
+.btn-primary:active:not(:disabled) {
+  transform: scale(0.98);
+}
+html.dark .btn-primary {
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14);
+}
+
+.btn-secondary {
+  background-color: var(--bg-raised);
+  color: var(--text-primary);
+  border: 1px solid var(--border-hairline);
+  transition: background-color 150ms var(--ease-out-expo), border-color 150ms var(--ease-out-expo), transform 150ms var(--ease-out-expo);
+}
+.btn-secondary:hover:not(:disabled) {
+  border-color: var(--border-strong);
+}
+.btn-secondary:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+.btn-subtle {
+  background-color: var(--accent-subtle);
+  color: var(--accent-ink);
+  border: 1px solid var(--accent-subtle-border);
+  transition: background-color 150ms var(--ease-out-expo), border-color 150ms var(--ease-out-expo), transform 150ms var(--ease-out-expo);
+}
+.btn-subtle:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+.shadow-card {
+  box-shadow: var(--shadow-sm);
+}
+
+.shadow-float {
+  box-shadow: var(--shadow-float);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.font-mono-code,
+.font-mono {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.ease-unslop {
+  transition-timing-function: var(--ease-out-expo);
+}
+
+@keyframes unslopEnter {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-unslop-enter {
+  animation: unslopEnter 320ms var(--ease-out-expo) both;
+}
+
+/* Restored brand logo tonal calibration per theme and color mode */
+.brand-logo-img {
+  filter: saturate(0.84) contrast(1.04);
+  transition: filter 180ms var(--ease-out-expo);
+}
+[data-theme="green"] .brand-logo-img,
+.theme-green .brand-logo-img {
+  filter: saturate(0.92) contrast(1.02);
+}
+html.dark[data-theme="green"] .brand-logo-img,
+html.dark.theme-green .brand-logo-img,
+[data-color-mode="dark"][data-theme="green"] .brand-logo-img {
+  filter: brightness(1.12) saturate(0.94) contrast(1.04);
+}
+
+/* Restored hero artwork tonal & edge integration for Warm Light, Dark Graphite, Cobalt & Pine */
+.hero-artwork-img {
+  filter: saturate(0.68) contrast(1.05) brightness(0.94) sepia(0.06);
+  transition: filter 220ms var(--ease-out-expo);
+}
+html.dark .hero-artwork-img,
+[data-color-mode="dark"] .hero-artwork-img {
+  filter: saturate(0.74) contrast(1.06) brightness(0.95);
+}
+[data-theme="green"] .hero-artwork-img,
+.theme-green .hero-artwork-img {
+  filter: hue-rotate(-52deg) saturate(0.64) contrast(1.06) brightness(0.88);
+}
+html.dark[data-theme="green"] .hero-artwork-img,
+html.dark.theme-green .hero-artwork-img,
+[data-color-mode="dark"][data-theme="green"] .hero-artwork-img {
+  filter: hue-rotate(-52deg) saturate(0.74) contrast(1.08) brightness(0.94);
+}
+
+.hero-artwork-mask {
+  -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 84%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 0%, #000 84%, transparent 100%);
+}
+
+/* Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-page);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 3px;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

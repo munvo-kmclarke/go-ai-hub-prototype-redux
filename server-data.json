@@ -1,0 +1,679 @@
+{
+  "homeContent": {
+    "heroKicker": "ENTERPRISE INTELLIGENCE SYSTEM",
+    "heroTitle1": "Accelerate your work with",
+    "heroTitle2": "Gemini Enterprise",
+    "heroSubtitle": "Your single destination for Google Workspace AI tools, curated prompts, proven team wins, and generative workflows designed for high-impact teams.",
+    "heroAskAiBtn": "Ask AI or Search Prompt",
+    "heroExploreBtn": "Explore Catalog",
+    "thisWeekTitle": "HIGHLIGHT OF THE WEEK",
+    "thisWeekSubtitle": "Fresh prompts, feature rollouts, and verified tool recommendations across your agency.",
+    "promptOfWeekBadge": "PROMPT OF THE WEEK",
+    "promptOfWeekTitle": "Meeting Assistant & Synthesis",
+    "newThisWeekBadge": "NEW THIS WEEK",
+    "newThisWeekTitle": "Workspace Studio 2.4",
+    "newThisWeekDesc": "Enterprise grounding and live presentation co-authoring.",
+    "toolsSpotlightBadge": "PLUGIN DIRECTORY",
+    "toolsSpotlightTitle": "Verified Agency Tools",
+    "toolsSpotlightDesc": "Explore 24+ Google Workspace and approved enterprise tools.",
+    "learnKicker": "LEARNING ACADEMY",
+    "learnTitle": "LEARN · WATCH THIS",
+    "learnSubtitle": "Short, practical training to help you get the most from AI.",
+    "seeAllInLearn": "See all in Learn",
+    "whatsNewKicker": "PLATFORM UPDATES & CHANGELOG",
+    "whatsNewTitle": "What's New in Go AI Hub",
+    "whatsNewSubtitle": "Weekly release notes, model updates, policy announcements, and new capabilities across the agency network.",
+    "toolsKicker": "PLUGIN DIRECTORY",
+    "toolsTitle": "Productivity Amplifiers",
+    "toolsSubtitle": "Discover approved tools, vetted plugins, and custom integrations configured specifically for agency operations.",
+    "browseAllTools": "Browse all tools",
+    "tryThisKicker": "INTERACTIVE LABS",
+    "tryThisTitle": "Experiment with Live Workflows",
+    "tryThisSubtitle": "Hands-on prompts and interactive workflows tested by agency teams. Run sample simulations or copy prompt templates directly.",
+    "thePromptLabel": "THE PROMPT",
+    "tryThisExploreBtn": "Explore more agency prompts",
+    "winsKicker": "SUCCESS STORIES",
+    "winsTitle": "Wins Wall",
+    "winsSubtitle": "Real agency teams sharing verified time saved, client pitch breakthroughs, and workflow wins.",
+    "seeAllWins": "Browse all wins",
+    "ctaKicker": "GET STARTED TODAY",
+    "ctaTitle1": "Ready to transform how your team works with",
+    "ctaTitle2": "Gemini?",
+    "ctaSubtitle": "Join hundreds of colleagues across your agency already accelerating daily tasks, drafting content faster, and collaborating with Google Workspace AI.",
+    "ctaCreateAccount": "Create Free Account",
+    "ctaWatchTour": "Watch Platform Tour",
+    "toolsApprovedKicker": "PLUGIN DIRECTORY",
+    "tryThisLabKicker": "INTERACTIVE LABS",
+    "tryThisLabTitle": "Experiment with Live Workflows",
+    "tryThisLabSubtitle": "Hands-on prompts and interactive workflows tested by agency teams. Run sample simulations or copy prompt templates directly.",
+    "winsGalleryKicker": "SUCCESS STORIES",
+    "gapQueueKicker": "CONTENT PIPELINE",
+    "gapQueueTitle": "Content Gap Queue",
+    "gapQueueSubtitle": "Topics and questions that couldn't be resolved with high confidence, automatically routed to L&D.",
+    "certTrackerTitle": "AGENCY CERTIFICATION TRACKER",
+    "certLevel": "Agency AI Practitioner",
+    "certDesc": "Complete 6 core masterclasses to earn verified credential badge and team prompt sharing clearance.",
+    "certCompletedCount": "3 / 6",
+    "certTotalXp": "450",
+    "completedLabel": "COMPLETED",
+    "totalXpLabel": "TOTAL XP"
+  },
+  "tracks": [
+    "Setup",
+    "Workspace",
+    "Creative",
+    "Research",
+    "Workflow"
+  ],
+  "lessons": [
+    {
+      "id": "lesson-1792664723333",
+      "title": "Gemini Enterprise Agent Platform",
+      "description": "Official training video on \"Gemini Enterprise Agent Platform\". Presented by Google Cloud. Covers workflow setup, client confidentiality rules, and tested prompt templates.",
+      "duration": "10 min",
+      "category": "Setup",
+      "level": "Beginner",
+      "views": "1 view",
+      "youtubeId": "t6Akeci5J8U",
+      "thumbnailUrl": "https://i.ytimg.com/vi/t6Akeci5J8U/hqdefault.jpg",
+      "keyTakeaways": [
+        "Outcome 1",
+        "Outcome 2"
+      ],
+      "tools": [
+        "Gemini Enterprise"
+      ],
+      "isEdited": true,
+      "isCustom": true
+    },
+    {
+      "id": "lesson-1792664684847",
+      "title": "Smart Persona",
+      "description": "Official training video on \"Smart Persona\". Presented by Munvo. Covers workflow setup, client confidentiality rules, and tested prompt templates.",
+      "duration": "12 min",
+      "category": "Setup",
+      "level": "Beginner",
+      "views": "1 view",
+      "youtubeId": "VHMgDCWA7qk",
+      "thumbnailUrl": "https://i.ytimg.com/vi/VHMgDCWA7qk/hqdefault.jpg",
+      "keyTakeaways": [
+        "Outcome 1"
+      ],
+      "tools": [
+        "Gemini Enterprise"
+      ],
+      "isEdited": true,
+      "isCustom": true
+    },
+    {
+      "id": "lesson-1792664495360",
+      "title": "How to use Gemini at Work with Google Workspace, NotebookLM, and Gemini Enterprise | Lesson 1",
+      "description": "Official training video on \"How to use Gemini at Work with Google Workspace, NotebookLM, and Gemini Enterprise | Lesson 1\". Presented by Google Workspace. Covers workflow setup, client confidentiality rules, and tested prompt templates.",
+      "duration": "12 min",
+      "category": "Setup",
+      "level": "Beginner",
+      "views": "1 view",
+      "youtubeId": "n9j_Tbj7NHQ",
+      "thumbnailUrl": "https://i.ytimg.com/vi/n9j_Tbj7NHQ/hqdefault.jpg",
+      "keyTakeaways": [
+        "Outcome 1"
+      ],
+      "tools": [
+        "Gemini Enterprise"
+      ],
+      "isEdited": true,
+      "isCustom": true
+    },
+    {
+      "id": "lesson-1792663802338",
+      "title": "How to Train Google Gemini to Write EXACTLY Like You (Step-by-Step)",
+      "description": "Official training video on \"How to Train Google Gemini to Write EXACTLY Like You (Step-by-Step)\". Presented by Blue Cow Marketing | Automating Your Growth. Covers workflow setup, client confidentiality rules, and tested prompt templates.",
+      "duration": "9 min",
+      "category": "Setup",
+      "level": "Beginner",
+      "views": "1 view",
+      "youtubeId": "3ZEtuzLrZaQ",
+      "thumbnailUrl": "https://img.youtube.com/vi/3ZEtuzLrZaQ/hqdefault.jpg",
+      "keyTakeaways": [
+        "Set up workflow steps",
+        "Apply data guardrails",
+        "Use tested prompts",
+        "Track cert progress"
+      ],
+      "tools": [
+        "Gemini Enterprise"
+      ],
+      "isEdited": true,
+      "isCustom": true
+    },
+    {
+      "id": "lesson-1792663612476",
+      "title": "5 Gemini Deep Research Tricks: The PhD Superpowers You’re Not Using Yet",
+      "description": "Official training video on \"5 Gemini Deep Research Tricks: The PhD Superpowers You’re Not Using Yet\". Presented by Andy Stapleton. Covers workflow setup, client confidentiality rules, and tested prompt templates.",
+      "duration": "7 min",
+      "category": "Setup",
+      "level": "Beginner",
+      "views": "1 view",
+      "youtubeId": "qEe5Zd-pRPo",
+      "thumbnailUrl": "https://img.youtube.com/vi/qEe5Zd-pRPo/hqdefault.jpg",
+      "keyTakeaways": [
+        "Set up workflow steps",
+        "Apply data guardrails",
+        "Use tested prompts",
+        "Track cert progress"
+      ],
+      "tools": [
+        "Gemini Enterprise"
+      ],
+      "isEdited": true,
+      "isCustom": true
+    },
+    {
+      "id": "lesson-1792662978485",
+      "title": "How to Use Google NotebookLM (Full Tutorial)",
+      "description": "Official training video on \"How to Use Google NotebookLM (Full Tutorial)\". Presented by Kevin Stratvert. Covers workflow setup, client confidentiality rules, and tested prompt templates.",
+      "duration": "11 min",
+      "category": "Setup",
+      "level": "Beginner",
+      "views": "1 view",
+      "youtubeId": "uSVBfyHBiDU",
+      "thumbnailUrl": "https://i.ytimg.com/vi/uSVBfyHBiDU/hqdefault.jpg",
+      "keyTakeaways": [
+        "Step-by-step workflow setup"
+      ],
+      "tools": [
+        "Gemini Enterprise"
+      ],
+      "isEdited": true,
+      "isCustom": true
+    },
+    {
+      "id": "lesson-1792662845361",
+      "title": "AI Powered Graphic Design - Midjourney, Firefly, GPT, Bard",
+      "description": "Official training video on \"AI Powered Graphic Design - Midjourney, Firefly, GPT, Bard\". Presented by desAIgn. Covers workflow setup, client confidentiality rules, and tested prompt templates.",
+      "duration": "7 min",
+      "category": "Setup",
+      "level": "Beginner",
+      "views": "1 view",
+      "youtubeId": "IxiKiRHy2v4",
+      "thumbnailUrl": "https://i.ytimg.com/vi/IxiKiRHy2v4/hqdefault.jpg",
+      "keyTakeaways": [
+        "Navigating copyright and IP indemnity",
+        "Using style references and character consistency",
+        "Upscaling and color matching for print and DOOH delivery"
+      ],
+      "tools": [
+        "Gemini Enterprise"
+      ],
+      "isEdited": true,
+      "isCustom": true
+    },
+    {
+      "id": "lesson-1792662780137",
+      "title": "5 Essential Google Sheets Data Cleaning Tips You Must Know!",
+      "description": "Official training video on \"5 Essential Google Sheets Data Cleaning Tips You Must Know!\". Presented by Analytics with Adam. Covers workflow setup, client confidentiality rules, and tested prompt templates.",
+      "duration": "6 min",
+      "category": "Setup",
+      "level": "Beginner",
+      "views": "1 view",
+      "youtubeId": "pIblnnAtjmk",
+      "thumbnailUrl": "https://i.ytimg.com/vi/pIblnnAtjmk/hqdefault.jpg",
+      "keyTakeaways": [
+        "Using =GEMINI() for batch text extraction",
+        "Automated sentiment classification",
+        "Generating multi-criteria pivot tables"
+      ],
+      "tools": [
+        "Gemini Enterprise"
+      ],
+      "isEdited": true,
+      "isCustom": true
+    }
+  ],
+  "wins": [
+    {
+      "id": "win-1",
+      "authorName": "Maya R.",
+      "authorRole": "Senior Strategist",
+      "agency": "Cossette",
+      "location": "Montreal",
+      "avatarUrl": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&h=200&q=80",
+      "title": "60 User Interviews Synthesized in One Afternoon",
+      "summary": "Synthesized 60 user interviews into a themed insights deck in one afternoon with Gemini.",
+      "backstory": "We were staring at 45 hours of raw zoom recordings and unstructured interview transcripts for a major telecommunications rebrand pitch. Instead of manual tagging that typically takes our strategy team 4 business days, we uploaded transcripts into NotebookLM and cross-referenced with Gemini Enterprise prompt chains. We extracted 8 recurring tension points and 14 validated customer quotes with verifiable timecodes.",
+      "promptCode": "You are a Principal Consumer Strategist at an advertising agency. \nReview the following user interview transcripts and identify:\n1. Top 5 emotional friction points mentioned across at least 3 participants.\n2. Direct quotes illustrating each friction point (cite participant ID).\n3. The unspoken belief system driving customer hesitations.\n4. Strategic implications for a brand campaign positioning.\n\nFormat the output into an executive slide deck outline with headline, 3 data proof points, and strategic takeaway for each theme.\n\nTranscripts:\n[ paste transcript batch here ]",
+      "toolUsed": "Gemini Enterprise & NotebookLM",
+      "kudos": 24,
+      "userHasUpvoted": false,
+      "createdAt": "2026-10-10",
+      "tags": [
+        "Strategy",
+        "Customer Insights",
+        "Deck Prep"
+      ]
+    },
+    {
+      "id": "win-2",
+      "authorName": "Daniel K.",
+      "authorRole": "Account Director",
+      "agency": "Cossette",
+      "location": "Toronto",
+      "avatarUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&h=200&q=80",
+      "title": "Recap Turnaround Slashed from 2 Hours to 10 Minutes",
+      "summary": "Cut recap turnaround from two hours to ten minutes with the “Try This” transcript prompt.",
+      "backstory": "Client status meetings with 12 stakeholders would generate messy disorganized notes. By adopting the standard Go AI Hub meeting transcript prompt, our account managers drop the raw Google Meet transcript in and generate a perfectly formatted client-ready email with clear deliverable owners and milestone dates before the client even leaves the video room.",
+      "promptCode": "You are my meeting assistant. Here is a raw call transcript.\n\nProduce, in this order:\n1) A 3-sentence summary a client could read\n2) Key decisions made\n3) Action items - owner + due date each\n4) Open questions to follow up\n\nKeep it tight and jargon-free.\n\nTranscript:\n[ paste transcript here ]",
+      "toolUsed": "Gemini for Workspace",
+      "kudos": 31,
+      "userHasUpvoted": false,
+      "createdAt": "2026-10-11",
+      "tags": [
+        "Account",
+        "Client Comms",
+        "Meeting Productivity"
+      ]
+    },
+    {
+      "id": "win-3",
+      "authorName": "Priya S.",
+      "authorRole": "Art Director",
+      "agency": "K72",
+      "location": "Vancouver",
+      "avatarUrl": "https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=200&h=200&q=80",
+      "title": "40 Poster Directions Explored with Firefly Before Review",
+      "summary": "Explored 40 poster directions with Firefly before the first internal review.",
+      "backstory": "Ahead of an initial creative sprint for an eco-mobility client, I needed to visualize multiple art directions ranging from brutalist typography over textured concrete to organic watercolor textures. Using Adobe Firefly with enterprise IP indemnity, I generated 40 distinct visual directions in 90 minutes. We brought 6 fully rendered boards to the internal review instead of crude scamps.",
+      "promptCode": "Commercial lifestyle poster key visual, minimalist Scandinavian aesthetic, organic natural textures, architectural concrete wall with soft shadows, subtle dandelion spore dispersal, clean cinematic lighting, 35mm lens, 8k resolution, muted pastel tones with deep slate contrast --style commercial-editorial",
+      "toolUsed": "Adobe Firefly",
+      "kudos": 18,
+      "userHasUpvoted": false,
+      "createdAt": "2026-10-09",
+      "tags": [
+        "Design",
+        "Creative Direction",
+        "Concepting"
+      ]
+    },
+    {
+      "id": "win-4",
+      "authorName": "Marc-Antoine B.",
+      "authorRole": "Creative Technologist",
+      "agency": "Septième",
+      "location": "Montreal",
+      "avatarUrl": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&h=200&q=80",
+      "title": "Interactive 3D WebGL Prototype Built in Half a Day",
+      "summary": "Built an interactive WebGL particle audio-visualizer for a luxury perfume pitch using Claude and Gemini code assist.",
+      "backstory": "Our pitch team wanted a live interactive digital experience to demonstrate brand vibrancy. Working with Gemini code reasoning, I scaffolded the Three.js shader pipeline and audio reactive curves in under 4 hours. The client approved the concept in the room.",
+      "promptCode": "Write a modular Three.js fragment and vertex shader simulation that maps audio frequency bins to Perlin noise displacement on an icosahedron geometry. Maintain 60fps on mobile Safari.",
+      "toolUsed": "Gemini Code Assist",
+      "kudos": 42,
+      "userHasUpvoted": false,
+      "createdAt": "2026-10-08",
+      "tags": [
+        "Technology",
+        "Creative Tech",
+        "Three.js"
+      ]
+    },
+    {
+      "id": "win-5",
+      "authorName": "Sarah L.",
+      "authorRole": "Media Planner",
+      "agency": "Jungle Media",
+      "location": "Toronto",
+      "avatarUrl": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&h=200&q=80",
+      "title": "Cross-Channel Spend Allocation Optimization in Sheets",
+      "summary": "Calculated optimal flighting and reach-frequency curves across 5 media channels in Sheets using Gemini formulas.",
+      "backstory": "Comparing GRPs, CPMs, and marginal conversion lift across connected TV, Meta, programmatic audio, and DOOH used to require complex manual spreadsheets. Gemini formula generation helped automate scenario modeling and generated executive variance explanations instantly.",
+      "promptCode": "=GEMINI(\"Analyze the following channel CPM and incremental reach table. Recommend an optimal budget reallocation of $250k from linear TV into digital audio and programmatic display that maximizes unique reach.\")",
+      "toolUsed": "Gemini for Workspace (Sheets)",
+      "kudos": 29,
+      "userHasUpvoted": false,
+      "createdAt": "2026-10-07",
+      "tags": [
+        "Media Planning",
+        "Sheets",
+        "Analytics"
+      ]
+    },
+    {
+      "id": "win-6",
+      "authorName": "Alexandre T.",
+      "authorRole": "Lead Data Scientist",
+      "agency": "Munvo",
+      "location": "Montreal",
+      "avatarUrl": "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=200&h=200&q=80",
+      "title": "Automated Customer Journey Segmentation with BigQuery ML",
+      "summary": "Generated SQL feature transformations and segment clusters for an airline loyalty client in 20 minutes.",
+      "backstory": "We used Gemini Enterprise to generate validated BigQuery SQL queries on 14 million loyalty redemption rows. Cut feature engineering time down by 80% while preserving strict GDPR/PII masking parameters.",
+      "promptCode": "Write a BigQuery SQL query to calculate rolling 90-day recency, frequency, and monetary value (RFM) metrics by user_id, normalizing values between 0 and 1 using percentile rankings. Ensure all PII fields remain salted and hashed.",
+      "toolUsed": "Gemini Enterprise",
+      "kudos": 37,
+      "userHasUpvoted": false,
+      "createdAt": "2026-10-05",
+      "tags": [
+        "Data Science",
+        "SQL",
+        "BigQuery"
+      ]
+    }
+  ],
+  "tools": [
+    {
+      "id": "tool-1",
+      "name": "Gemini for Workspace",
+      "tagline": "Drafts, summaries and data cleanup inside the tools you already use.",
+      "description": "Embedded natively in Docs, Sheets, Slides, Drive, and Gmail. Enables contextual draft generation, automated spreadsheet formulas, presentation slide outlines, and email thread summaries with enterprise security.",
+      "category": "Spreadsheets & Docs",
+      "agencyApproval": "Approved Enterprise",
+      "iconType": "workspace",
+      "guideUrl": "/tools/gemini-workspace",
+      "features": [
+        "=GEMINI() in Sheets",
+        "Help me write in Docs",
+        "Slide concepting",
+        "Email recap in Gmail"
+      ],
+      "recommendedFor": [
+        "Account Managers",
+        "Media Planners",
+        "Operations",
+        "Copywriters"
+      ]
+    },
+    {
+      "id": "tool-2",
+      "name": "Gemini Enterprise",
+      "tagline": "Chat and research over your company data with guardrails.",
+      "description": "The secure AI conversational interface backed by Google Vertex AI. Trained on modern multimodal models with zero data retention for training, SOC2 compliance, and direct grounding in company knowledge repositories.",
+      "category": "Text & Reasoning",
+      "agencyApproval": "Approved Enterprise",
+      "iconType": "enterprise",
+      "guideUrl": "/tools/gemini-enterprise",
+      "features": [
+        "Zero training on company data",
+        "Multi-document grounding",
+        "Deep research modes",
+        "Code interpreter"
+      ],
+      "recommendedFor": [
+        "Strategists",
+        "Creative Directors",
+        "Data Scientists",
+        "Client Leads"
+      ]
+    },
+    {
+      "id": "tool-3",
+      "name": "Gemini App",
+      "tagline": "Standalone chat for quick asks on any device.",
+      "description": "Fast multimodal chat for quick drafting, brainstorm iterations, image inspections, and everyday workflow accelerators accessible on web and mobile devices.",
+      "category": "Text & Reasoning",
+      "agencyApproval": "Approved Enterprise",
+      "iconType": "gemini",
+      "guideUrl": "/tools/gemini-app",
+      "features": [
+        "Fast response latency",
+        "Mobile app sync",
+        "Voice input support",
+        "Web search grounding"
+      ],
+      "recommendedFor": [
+        "All Agency Staff",
+        "New Learners",
+        "Quick Brainstorms"
+      ]
+    },
+    {
+      "id": "tool-4",
+      "name": "NotebookLM",
+      "tagline": "Ground answers in your own briefs and decks — citations, not hallucinations.",
+      "description": "A personalized AI collaborator that is grounded strictly in the source documents you upload (PDFs, Docs, web links, audio transcripts). Every answer includes verifiable source citations.",
+      "category": "Research & Notes",
+      "agencyApproval": "Approved Enterprise",
+      "iconType": "notebooklm",
+      "guideUrl": "/tools/notebooklm",
+      "features": [
+        "Document citations",
+        "Audio Overview podcasts",
+        "Briefing synthesis",
+        "Source isolation"
+      ],
+      "recommendedFor": [
+        "Strategists",
+        "Researchers",
+        "Account Leads",
+        "Planners"
+      ]
+    },
+    {
+      "id": "tool-5",
+      "name": "Adobe Firefly",
+      "tagline": "Commercial-safe generative visual creation trained on licensed stock.",
+      "description": "Enterprise image and vector generator trained exclusively on Adobe Stock and public domain content, backed by Adobe intellectual property indemnification.",
+      "category": "Visual & Creative",
+      "agencyApproval": "Approved Enterprise",
+      "iconType": "firefly",
+      "guideUrl": "/tools/adobe-firefly",
+      "features": [
+        "IP indemnification",
+        "Generative Fill in Photoshop",
+        "Text to Vector in Illustrator",
+        "Style matching"
+      ],
+      "recommendedFor": [
+        "Art Directors",
+        "Designers",
+        "Production Artists",
+        "Retouchers"
+      ]
+    },
+    {
+      "id": "tool-6",
+      "name": "Claude 3.5 Sonnet",
+      "tagline": "Superior code generation, artifact previews, and nuanced long-form tone.",
+      "description": "Leading model for complex software logic, front-end interactive prototypes, SVG design coding, and nuanced stylistic editorial edits with 200k token context.",
+      "category": "Text & Reasoning",
+      "agencyApproval": "Pilot Team",
+      "iconType": "claude",
+      "guideUrl": "/tools/claude",
+      "features": [
+        "Artifacts live rendering",
+        "Exceptional coding accuracy",
+        "200k context window",
+        "Nuanced prose"
+      ],
+      "recommendedFor": [
+        "Creative Technologists",
+        "Developers",
+        "Senior Copywriters"
+      ]
+    }
+  ],
+  "contentGaps": [
+    {
+      "id": "gap-1",
+      "queryText": "How to automate client weekly status reports using Gemini in Google Slides?",
+      "routingTrace": [
+        {
+          "step": 1,
+          "source": "Internal Library",
+          "status": "NO_MATCH",
+          "confidence": 0.38,
+          "latencyMs": 220
+        },
+        {
+          "step": 2,
+          "source": "Gemini Enterprise",
+          "status": "MATCH_FOUND",
+          "confidence": 0.74,
+          "latencyMs": 1100
+        }
+      ],
+      "userEmail": "kevin.clarke@munvo.ca",
+      "userAgency": "Munvo",
+      "userRole": "Director of AI Strategy",
+      "timestamp": "2026-10-11T14:32:00Z",
+      "notes": "Account managers are asking for a repeatable template to export Sheet metrics directly into client Slides.",
+      "status": "Curriculum Planned",
+      "priority": "High",
+      "upvotes": 14
+    },
+    {
+      "id": "gap-2",
+      "queryText": "How to conduct legal compliance checks on generative AI images for financial clients?",
+      "routingTrace": [
+        {
+          "step": 1,
+          "source": "Internal Library",
+          "status": "NO_MATCH",
+          "confidence": 0.25,
+          "latencyMs": 195
+        },
+        {
+          "step": 2,
+          "source": "Gemini Enterprise",
+          "status": "LOW_CONFIDENCE",
+          "confidence": 0.49,
+          "latencyMs": 1250
+        },
+        {
+          "step": 3,
+          "source": "YouTube Data API",
+          "status": "VIDEO_FOUND",
+          "confidence": 0.65,
+          "latencyMs": 340
+        }
+      ],
+      "userEmail": "maya.r@cossette.com",
+      "userAgency": "Cossette",
+      "userRole": "Senior Strategist",
+      "timestamp": "2026-10-10T11:15:00Z",
+      "notes": "Need an agency-wide compliance flowchart before delivering Firefly and Midjourney assets to banking clients.",
+      "status": "In Production",
+      "priority": "High",
+      "upvotes": 22
+    },
+    {
+      "id": "gap-3",
+      "queryText": "Midjourney parameter cheat sheet for automotive reflections and lighting",
+      "routingTrace": [
+        {
+          "step": 1,
+          "source": "Internal Library",
+          "status": "NO_MATCH",
+          "confidence": 0.41,
+          "latencyMs": 210
+        },
+        {
+          "step": 2,
+          "source": "Gemini Enterprise",
+          "status": "MATCH_FOUND",
+          "confidence": 0.81,
+          "latencyMs": 980
+        }
+      ],
+      "userEmail": "priya.s@k72.ca",
+      "userAgency": "K72",
+      "userRole": "Art Director",
+      "timestamp": "2026-10-09T09:44:00Z",
+      "notes": "Car commercials need specific studio lighting parameters (--s 250 --v 6.1).",
+      "status": "Under Review",
+      "priority": "Medium",
+      "upvotes": 9
+    }
+  ],
+  "whatsNewItems": [
+    {
+      "id": "update-1",
+      "date": "October 12, 2026",
+      "badge": "Platform Release",
+      "type": "Platform",
+      "title": "Gemini Enterprise is now live across all 11 agency workspaces",
+      "summary": "Full network deployment completed for Cossette, K72, Septième, Magic Circle Workshop, Cossette Media, Jungle Media, Munvo, Impact Recherche, Plus Partners, AIM, and Visionnaire.",
+      "details": [
+        "Zero training retention: Company briefs and prompts are never used to train foundational models.",
+        "SSO integration auto-detects agency clearance and provisions shared team prompt libraries.",
+        "3-tier cascade resolution enabled in Go AI Hub Ask AI search engine."
+      ],
+      "action": {
+        "label": "Try in Ask AI",
+        "tab": "home"
+      }
+    },
+    {
+      "id": "update-2",
+      "date": "October 5, 2026",
+      "badge": "Model Update",
+      "type": "Models",
+      "title": "Multimodal Deep Research added to Gemini sidepanel",
+      "summary": "Analyze complex PDF brand guidelines, 100-slide competitor decks, and multi-hour audio interviews with source-grounded inline citations.",
+      "details": [
+        "Direct citation numbers linked to source page and paragraph.",
+        "Automatic synthesis into executive pitch bullets or narrative arcs."
+      ],
+      "action": {
+        "label": "Watch 8 min tutorial",
+        "tab": "learn"
+      }
+    },
+    {
+      "id": "update-3",
+      "date": "September 28, 2026",
+      "badge": "Security & Policy",
+      "type": "Security",
+      "title": "Updated Generative AI Client Safety & IP Guidelines published",
+      "summary": "Clear rules on commercial asset creation with Adobe Firefly indemnity, Midjourney internal scamp boundaries, and client PII masking protocols.",
+      "details": [
+        "Mandatory security guardrail banners embedded on all external model relays.",
+        "Automated content gap flagging pipeline for unanswered policy questions."
+      ],
+      "action": {
+        "label": "Explore Tools Directory",
+        "tab": "tools-plugins"
+      }
+    }
+  ],
+  "tryThisItems": [
+    {
+      "id": "p-1",
+      "title": "Client Meeting Recap & Action Item Extractor",
+      "category": "Account Management & Meetings",
+      "tool": "Gemini for Workspace & Meet",
+      "estTime": "3 min turnaround",
+      "code": "You are my agency meeting assistant. Here is a raw call transcript.\n\nProduce, in this order:\n1) A 3-sentence summary a client could read\n2) Key decisions made\n3) Action items - owner + due date each\n4) Open questions to follow up\n\nKeep it tight and jargon-free.\n\nTranscript:\n[ paste transcript here ]",
+      "sampleInput": "Transcript:\nKevin: We reviewed the Q4 media flight plan. Total budget signed off at $320k.\nPriya: Great. Let's reallocate $45k from static display banners into TikTok Spark Ads.\nKevin: Done. Priya, can you deliver the color-graded 15s video cuts by Thursday noon?\nPriya: Absolutely, I'll send the Box folder by 11:30am Thursday.\nKevin: Perfect. Client legal will check contest terms Friday morning.",
+      "simulatedOutput": "1) SUMMARY:\nThe team finalized the Q4 omni-channel media budget at $320k, reallocating $45k into TikTok Spark Ads. Creative video assets are on track for Thursday delivery, with client legal terms sign-off slated for Friday.\n\n2) KEY DECISIONS:\n• $45k budget reallocation into TikTok Spark Ads approved.\n\n3) ACTION ITEMS:\n• Priya S. — Deliver color-graded 15s cuts to ad operations by Thursday noon.\n• Kevin C. — Coordinate contest terms review with client legal by Friday morning.\n\n4) OPEN QUESTIONS:\n• Will the client legal team require secondary review for state-specific contest rules?"
+    },
+    {
+      "id": "p-2",
+      "title": "7-Slide Executive Pitch Deck Arc Generator",
+      "category": "Strategy & New Business",
+      "tool": "Gemini Enterprise & NotebookLM",
+      "estTime": "10 min turnaround",
+      "code": "You are a Principal Brand Strategist at an advertising agency. \nReview the following background research and generate a 7-slide presentation narrative arc:\nSlide 1: Executive Tension & Industry Context\nSlide 2: The Consumer Dilemma (Unspoken fear or friction)\nSlide 3: Market White Space Opportunity\nSlide 4: Strategic Brand Positioning Pillar\nSlide 5: Creative Campaign Platform & Big Idea\nSlide 6: Omnichannel Channel Architecture & Phasing\nSlide 7: Success Metrics & Business KPIs\n\nFor each slide, provide:\n• Headline\n• 3 data-backed proof points\n• Strategic takeaway recommendation",
+      "sampleInput": "Agency research context:\nIndustry: RTD clean energy beverage category.\nTension: 68% of 25-35 year-old knowledge workers want sustained midday focus without caffeine crash or artificial sweeteners.",
+      "simulatedOutput": "SLIDE 1: INDUSTRY CONTEXT\nHeadline: Modern energy drinks have a trust deficit.\n• 72% of buyers want zero refined sugar.\n• Category is saturated with extreme sports neon packaging.\n• Opportunity: Clean functional energy is outgrowing traditional soda 4x.\n\nSLIDE 2: THE CONSUMER DILEMMA\nHeadline: Professionals want focus, not heart palpitations.\n• Unspoken feeling: \"I need to survive my afternoon meetings, but I hate the jittery chemical rush\".\n• Strategic Takeaway: Position product as mental clarity rather than extreme physical stimulation."
+    },
+    {
+      "id": "p-3",
+      "title": "Multi-Tone Copywriting Headline Matrix",
+      "category": "Creative & Copywriting",
+      "tool": "Gemini for Workspace & Docs",
+      "estTime": "5 min turnaround",
+      "code": "You are an award-winning creative copywriter. \nFor the product and target brief below, write 3 pairs of headlines and body copy across two distinct tones:\nTone 1: Punchy, irreverent, and self-aware.\nTone 2: Understated, architectural, and sophisticated.\n\nProduct: Over-ear noise cancelling headphones designed for remote agency workers.",
+      "sampleInput": "Product brief: 42dB active cancellation, memory foam earcups, 40-hour battery, minimal matte titanium build.",
+      "simulatedOutput": "TONE 1: PUNCHY & IRREVERENT\nHeadline: Bye, open-plan office.\nBody: Forty hours of pure focus. Let the steam wand scream into the void.\n\nTONE 2: UNDERSTATED & SOPHISTICATED\nHeadline: Silence, by design.\nBody: Architectural sound isolation for minds that build things."
+    }
+  ],
+  "changeLog": [
+    {
+      "id": "log-1792675953245",
+      "timestamp": "2026-10-22T13:32:33.245Z",
+      "admin": "Kevin Clarke",
+      "page": "Home",
+      "details": "Updated home page content"
+    }
+  ],
+  "userActivityLog": []
+}
